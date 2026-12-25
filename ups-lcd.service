@@ -1,0 +1,13 @@
+[Unit]
+Description=UPS LCD status indicator
+Requires=apcupsd.service
+After=apcupsd.service
+
+[Service]
+ExecStart=/opt/upslcd/ups-lcd/ups_lcd.py
+User=upslcd
+WorkingDirectory=/opt/upslcd/ups-lcd
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

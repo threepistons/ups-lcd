@@ -1,0 +1,17 @@
+# Battery thresholds
+low = 30
+critical = 15
+
+# Where and what is my display?
+device = "/dev/ttyACM0"
+baud = 115200
+
+# How to display
+refresh = 10
+brightness = 255
+contrast = 255
+
+[colours]
+critical = [255,8,4]
+high = [0,255,0]
+low = [255,95,0]
