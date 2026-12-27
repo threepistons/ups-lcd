@@ -2,6 +2,10 @@
 
 This writes the current battery charge level and output load of an APC Back-UPS to an Adafruit LCD backpack.
 
+## Prerequisites
+
+You need to install and configure `apcupsd`.
+
 ## Systemd integration
 
 As root:
